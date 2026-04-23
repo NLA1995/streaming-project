@@ -1,0 +1,28 @@
+{% extends "layout.html" %}
+
+{% block title %}
+    Index
+{% endblock %}
+
+{% block main %}
+    <table action="/" method="get" class="table table-striped" style="width:100%">
+        <thead>
+            <tr>
+                <th>Movies</th>
+                <th>Year</th>
+                <th>Rating</th>
+            </tr>
+
+        </thead>
+        <tbody>
+            {% for i in mov %}
+            <tr>
+                <td><a  href="https://www.youtube.com/results?search_query={{i.title}}+{{i.year}}+movie+trailer" target="_blank">{{i.title}}<a/></td>
+                <td>{{i.year}}</td>
+                <td>{{i.rating}}</td>
+
+            </tr>
+        {% endfor %}
+         </tbody>
+      </table>
+{% endblock %}

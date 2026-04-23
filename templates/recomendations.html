@@ -1,0 +1,107 @@
+{% extends "layout.html" %}
+
+{% block title %}
+    Recomendations
+{% endblock %}
+
+{% block main %}
+
+<style>
+    * {
+      box-sizing: border-box;
+    }
+
+    .row {
+      display: flex;
+    }
+
+    /* Create three equal columns that sits next to each other */
+    .column {
+      flex: 33.33%;
+      padding: 5px;
+    }
+</style>
+<h1>Movies</h1>
+
+<div class="row">
+    <div class="column">
+        <a href="https://www.imdb.com/search/title?genres=comedy&amp;explore=title_type,genres&amp;pf_rd_m=A2FGELUUNOQJNL&amp;pf_rd_p=3396781f-d87f-4fac-8694-c56ce6f490fe&amp;pf_rd_r=ZZ1WV3Z3SP9C67Y6JGJP&amp;pf_rd_s=center-1&amp;pf_rd_t=15051&amp;pf_rd_i=genre&amp;ref_=ft_gnr_pr1_i_1" target="_blank">
+        <img class="pri_image, " title="Comedy" alt="Comedy" src="https://m.media-amazon.com/images/G/01/IMDb/genres/Comedy._CB1513316167_SX233_CR0,0,233,131_AL_.jpg" target="_blank"> </a>
+    </div>
+    <div class="column">
+        <a href="https://www.imdb.com/search/title?genres=sci-fi&amp;explore=title_type,genres&amp;pf_rd_m=A2FGELUUNOQJNL&amp;pf_rd_p=3396781f-d87f-4fac-8694-c56ce6f490fe&amp;pf_rd_r=ZZ1WV3Z3SP9C67Y6JGJP&amp;pf_rd_s=center-1&amp;pf_rd_t=15051&amp;pf_rd_i=genre&amp;ref_=ft_gnr_pr1_i_2" target="_blank">
+        <img class="pri_image" title="Sci-Fi" alt="Sci-Fi" src="https://m.media-amazon.com/images/G/01/IMDb/genres/Sci-Fi._CB1513316168_SX233_CR0,0,233,131_AL_.jpg" target="_blank"></a>
+    </div>
+    <div class="column">
+        <a href="https://www.imdb.com/search/title?genres=horror&amp;explore=title_type,genres&amp;pf_rd_m=A2FGELUUNOQJNL&amp;pf_rd_p=3396781f-d87f-4fac-8694-c56ce6f490fe&amp;pf_rd_r=ZZ1WV3Z3SP9C67Y6JGJP&amp;pf_rd_s=center-1&amp;pf_rd_t=15051&amp;pf_rd_i=genre&amp;ref_=ft_gnr_pr1_i_3" target="_blank">
+        <img class="pri_image" title="Horror" alt="Horror" src="https://m.media-amazon.com/images/G/01/IMDb/genres/Horror._CB1513316168_SX233_CR0,0,233,131_AL_.jpg" target="_blank"> </a>
+    </div>
+</div>
+<div class="row">
+    <div class="column">
+      <a href="https://www.imdb.com/search/title?genres=romance&amp;explore=title_type,genres&amp;pf_rd_m=A2FGELUUNOQJNL&amp;pf_rd_p=e0da8c98-35e8-4ebd-8e86-e7d39c92730c&amp;pf_rd_r=CT3GEBHG9RWN04F0ZP2G&amp;pf_rd_s=center-2&amp;pf_rd_t=15051&amp;pf_rd_i=genre&amp;ref_=ft_gnr_pr2_i_1" target="_blank">
+      <img class="pri_image" title="Romance" alt="Romance" src="https://m.media-amazon.com/images/G/01/IMDb/genres/Romance._CB1513316168_SX233_CR0,0,233,131_AL_.jpg" target="_blank"></a>
+    </div>
+    <div class="column">
+      <a href="https://www.imdb.com/search/title?genres=action&amp;explore=title_type,genres&amp;pf_rd_m=A2FGELUUNOQJNL&amp;pf_rd_p=e0da8c98-35e8-4ebd-8e86-e7d39c92730c&amp;pf_rd_r=CT3GEBHG9RWN04F0ZP2G&amp;pf_rd_s=center-2&amp;pf_rd_t=15051&amp;pf_rd_i=genre&amp;ref_=ft_gnr_pr2_i_2" target="_blank">
+      <img class="pri_image" title="Action" alt="Action" src="https://m.media-amazon.com/images/G/01/IMDb/genres/Action._CB1513316166_SX233_CR0,0,233,131_AL_.jpg"target="_blank"></a>
+    </div>
+    <div class="column">
+      <a href="https://www.imdb.com/search/title?genres=thriller&amp;explore=title_type,genres&amp;pf_rd_m=A2FGELUUNOQJNL&amp;pf_rd_p=e0da8c98-35e8-4ebd-8e86-e7d39c92730c&amp;pf_rd_r=CT3GEBHG9RWN04F0ZP2G&amp;pf_rd_s=center-2&amp;pf_rd_t=15051&amp;pf_rd_i=genre&amp;ref_=ft_gnr_pr2_i_3" target="_blank">
+      <img class="pri_image" title="Thriller" alt="Thriller" src="https://m.media-amazon.com/images/G/01/IMDb/genres/Thriller._CB1513316169_SX233_CR0,0,233,131_AL_.jpg" target="_blank"></a>
+    </div>
+</div>
+
+<div class="row">
+  <div class="column">
+    <a href="https://www.imdb.com/search/title?genres=drama&amp;explore=title_type,genres&amp;pf_rd_m=A2FGELUUNOQJNL&amp;pf_rd_p=f1cf7b98-03fb-4a83-95f3-d833fdba0471&amp;pf_rd_r=CT3GEBHG9RWN04F0ZP2G&amp;pf_rd_s=center-3&amp;pf_rd_t=15051&amp;pf_rd_i=genre&amp;ref_=ft_gnr_pr3_i_1" target="_blank">
+    <img class="pri_image" title="Drama" alt="Drama" src="https://m.media-amazon.com/images/G/01/IMDb/genres/Drama._CB1513316168_SX233_CR0,0,233,131_AL_.jpg" target="_blank"> </a>
+  </div>
+  <div class="column">
+    <a href="https://www.imdb.com/search/title?genres=mystery&amp;explore=title_type,genres&amp;pf_rd_m=A2FGELUUNOQJNL&amp;pf_rd_p=f1cf7b98-03fb-4a83-95f3-d833fdba0471&amp;pf_rd_r=CT3GEBHG9RWN04F0ZP2G&amp;pf_rd_s=center-3&amp;pf_rd_t=15051&amp;pf_rd_i=genre&amp;ref_=ft_gnr_pr3_i_2" target="_blank">
+    <img class="pri_image" title="Mystery" alt="Mystery" src="https://m.media-amazon.com/images/G/01/IMDb/genres/Mystery._CB1513316168_SX233_CR0,0,233,131_AL_.jpg" target="_blank"> </a>
+  </div>
+  <div class="column">
+    <a href="https://www.imdb.com/search/title?genres=crime&amp;explore=title_type,genres&amp;pf_rd_m=A2FGELUUNOQJNL&amp;pf_rd_p=f1cf7b98-03fb-4a83-95f3-d833fdba0471&amp;pf_rd_r=CT3GEBHG9RWN04F0ZP2G&amp;pf_rd_s=center-3&amp;pf_rd_t=15051&amp;pf_rd_i=genre&amp;ref_=ft_gnr_pr3_i_3" target="_blank">
+    <img class="pri_image" title="Crime" alt="Crime" src="https://m.media-amazon.com/images/G/01/IMDb/genres/Crime._CB1513316167_SX233_CR0,0,233,131_AL_.jpg" target="_blank"> </a>
+  </div>
+</div>
+
+<div class="row">
+  <div class="column">
+    <a href="https://www.imdb.com/search/title?genres=animation&amp;explore=title_type,genres&amp;pf_rd_m=A2FGELUUNOQJNL&amp;pf_rd_p=fd0c0dd4-de47-4168-baa8-239e02fd9ee7&amp;pf_rd_r=CT3GEBHG9RWN04F0ZP2G&amp;pf_rd_s=center-4&amp;pf_rd_t=15051&amp;pf_rd_i=genre&amp;ref_=ft_gnr_pr4_i_1"  target="_blank">
+    <img class="pri_image" title="Animation" alt="Animation" src="https://m.media-amazon.com/images/G/01/IMDb/genres/Animation._CB1513316167_SX233_CR0,0,233,131_AL_.jpg"  target="_blank"> </a>
+  </div>
+  <div class="column">
+    <a href="https://www.imdb.com/search/title?genres=adventure&amp;explore=title_type,genres&amp;pf_rd_m=A2FGELUUNOQJNL&amp;pf_rd_p=fd0c0dd4-de47-4168-baa8-239e02fd9ee7&amp;pf_rd_r=CT3GEBHG9RWN04F0ZP2G&amp;pf_rd_s=center-4&amp;pf_rd_t=15051&amp;pf_rd_i=genre&amp;ref_=ft_gnr_pr4_i_2" target="_blank">
+      <img class="pri_image" title="Adventure" alt="Adventure" src="https://m.media-amazon.com/images/G/01/IMDb/genres/Adventure._CB1513316166_SX233_CR0,0,233,131_AL_.jpg" target="_blank"> </a>
+  </div>
+  <div class="column">
+    <a href="https://www.imdb.com/search/title?genres=fantasy&amp;explore=title_type,genres&amp;pf_rd_m=A2FGELUUNOQJNL&amp;pf_rd_p=fd0c0dd4-de47-4168-baa8-239e02fd9ee7&amp;pf_rd_r=CT3GEBHG9RWN04F0ZP2G&amp;pf_rd_s=center-4&amp;pf_rd_t=15051&amp;pf_rd_i=genre&amp;ref_=ft_gnr_pr4_i_3" target="_blank">
+    <img class="pri_image" title="Fantasy" alt="Fantasy" src="https://m.media-amazon.com/images/G/01/IMDb/genres/Fantasy._CB1513316168_SX233_CR0,0,233,131_AL_.jpg" target="_blank"> </a>
+  </div>
+</div>
+
+<div class="row">
+  <div class="column">
+    <a href="https://www.imdb.com/search/title?genres=comedy,romance&amp;explore=title_type,genres&amp;pf_rd_m=A2FGELUUNOQJNL&amp;pf_rd_p=a581b14c-5a82-4e29-9cf8-54f909ced9e1&amp;pf_rd_r=CT3GEBHG9RWN04F0ZP2G&amp;pf_rd_s=center-5&amp;pf_rd_t=15051&amp;pf_rd_i=genre&amp;ref_=ft_gnr_pr5_i_1" target="_blank">
+    <img class="pri_image" title="Comedy-Romance" alt="Comedy-Romance" src="https://m.media-amazon.com/images/G/01/IMDb/genres/Comedy-Romance._CB1513316167_SX233_CR0,0,233,131_AL_.jpg" target="_blank"> </a>
+  </div>
+  <div class="column">
+    <a href="https://www.imdb.com/search/title?genres=action,comedy&amp;explore=title_type,genres&amp;pf_rd_m=A2FGELUUNOQJNL&amp;pf_rd_p=a581b14c-5a82-4e29-9cf8-54f909ced9e1&amp;pf_rd_r=CT3GEBHG9RWN04F0ZP2G&amp;pf_rd_s=center-5&amp;pf_rd_t=15051&amp;pf_rd_i=genre&amp;ref_=ft_gnr_pr5_i_2"  target="_blank">
+    <img class="pri_image" title="Action-Comedy" alt="Action-Comedy" src="https://m.media-amazon.com/images/G/01/IMDb/genres/Action-Comedy._CB1513316166_SX233_CR0,0,233,131_AL_.jpg" target="_blank"> </a>
+  </div>
+  <div class="column">
+    <a href="https://www.imdb.com/search/keyword?keywords=superhero&amp;pf_rd_m=A2FGELUUNOQJNL&amp;pf_rd_p=a581b14c-5a82-4e29-9cf8-54f909ced9e1&amp;pf_rd_r=CT3GEBHG9RWN04F0ZP2G&amp;pf_rd_s=center-5&amp;pf_rd_t=15051&amp;pf_rd_i=genre&amp;ref_=ft_gnr_pr5_i_3" target="_blank" >
+    <img class="pri_image" title="Superhero" alt="Superhero" src="https://m.media-amazon.com/images/G/01/IMDb/genres/Superhero._CB1513316168_SX233_CR0,0,233,131_AL_.jpg" target="_blank"> </a>
+   </div>
+</div>
+
+
+
+
+
+
+
+
+{% endblock %}

@@ -1,0 +1,86 @@
+{% extends "layout.html" %}
+
+{% block title %}
+   News
+{% endblock %}
+
+{% block main %}
+
+<style>
+    table{
+    border: 2px;
+    text-align: center;
+    font-size: 11tpx;
+    background-color:#edf7fft;
+    }
+    th{
+    border: 5px;
+    }
+    td{
+    border: 5px;
+    }
+    #space{
+
+    border-collapse: separate;
+    border-spacing: 180px;
+    }
+</style>
+
+<h1>News</h1>
+
+<table id = "space">
+<tr>
+    <th>
+            <div class="card" style="width: 18rem;">
+                <img src="https://variety.com/wp-content/uploads/2023/02/Creed-5.jpg?w=681&amp;h=383&amp;crop=1" class="card-img-top" alt="Box Office: ‘Creed III’ Opens With $5.45 Million in Previews">
+                    <div class="card-body">
+                        <h5 class="card-title">Creed</h5>
+                        <p class="card-text">The third “Creed” film is looking to deliver a powerful blow to the weekend box office.</p>
+                        <a href="https://variety.com/2023/film/news/creed-3-box-office-previews-1235540100/" target="_blank" class="btn btn-primary">Read</a>
+                    </div>
+            </div>
+    </th>
+    <th>
+            <div class="card" style="width: 18rem;">
+                <img src="https://variety.com/wp-content/uploads/2023/01/Guilty-Conscience-1111_152581320163cadb432562e-1024x585-cr-res.jpg?w=681&amp;h=383&amp;crop=1" alt="A Guilty Conscience" class="card-img-top" alt="Already the highest grossing local film in its home market, courtroom drama">
+                    <div class="card-body">
+                        <h5 class="card-title">A Guilty Conscience</h5>
+                        <p class="card-text">Already the highest grossing local film in its home market, courtroom drama.</p>
+                        <a href="https://variety.com/2023/film/asia/box-office-a-guilty-conscience-global-bulletin-1235541968/" target="_blank" class="btn btn-primary">Read</a>
+                    </div>
+            </div>
+    </th>
+    <th>
+            <div class="card" style="width: 18rem;">
+                <img src="https://www.hollywoodreporter.com/wp-content/uploads/2023/01/https___cdn.sanity.io_images_xq1bjtf4_production_8233d9c057e131152eb7265002c04915b0681391-6000x4000-H-2023.jpg" class="card-img-top" alt="Box Office: ‘Among the winners were Everything Everywhere All at Once, for original screenplay; Women Talking, for adapted screenplay">
+                    <div class="card-body">
+                        <h5 class="card-title">Everything Everywhere</h5>
+                        <p class="card-text">WGA Awards: ‘Everything Everywhere’ Wins for Original Screenplay.</p>
+                        <a href="https://www.hollywoodreporter.com/movies/movie-news/writers-guild-awards-2023-winners-list-1235340028/" target="_blank" class="btn btn-primary">Read</a>
+                    </div>
+            </div>
+    </th>
+    <th>
+        <div class="card" style="width: 18rem;">
+            <img src="https://www.hollywoodreporter.com/wp-content/uploads/2023/03/We-Have-a-Ghost-Still-Larry-Tanz-Inset-Getty-H-2023.jpg?w=1296&amp;h=730&amp;crop=1" class="card-img-top" alt="Netflix Europe Content Chief on What Members Watch: “Six Different Genres Every Month”.">
+                <div class="card-body">
+                    <h5 class="card-title">Netflix Europe Content</h5>
+                    <p class="card-text">Netflix Europe Content Chief on What Members Watch: “Six Different Genres Every Month”.</p>
+                    <a href="https://www.hollywoodreporter.com/business/business-news/netflix-europe-emea-content-executive-genres-1235340091/" target="_blank" class="btn btn-primary">Read</a>
+                </div>
+        </div>
+    </th>
+    <th>
+        <div class="card" style="width: 18rem;">
+            <img src="https://www.thewrap.com/wp-content/uploads/2023/03/Turning-Red-Chinatown-936x527.jpg" class="card-img-top" alt="How ‘Turning Red’ Avoided Chinatown Clichés">
+                <div class="card-body">
+                    <h5 class="card-title">Turning Red</h5>
+                    <p class="card-text">How ‘Turning Red’ Avoided Chinatown Clichés.</p>
+                    <a href="https://www.thewrap.com/pixar-turning-red-chinatown-explained/"  target="_blank" class="btn btn-primary">Read</a>
+                </div>
+        </div>
+    </th>
+</tr>
+</table>
+
+{% endblock %}
